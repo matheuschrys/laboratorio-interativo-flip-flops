@@ -2,6 +2,11 @@
 
 Aplicacao web educativa para estudar Circuitos Sequenciais e praticar diagramas de tempo de flip-flops RS, JK, T, D, JK com Preset/Clear e JK Mestre-Escravo.
 
+## Links
+
+- Aplicacao publicada: https://laboratorio-interativo-flip-flops.vercel.app
+- Repositorio: https://github.com/matheuschrys/laboratorio-interativo-flip-flops
+
 ## Objetivo
 
 O projeto ensina o aluno a identificar bordas ativas do clock, ler entradas no instante correto, usar tabelas de estado, atualizar Q, interpretar Q barrado e resolver exercicios com correcao automatica e explicacao passo a passo.
