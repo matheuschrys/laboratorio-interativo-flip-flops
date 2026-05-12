@@ -1,0 +1,5 @@
+# Materiais brutos de referencia usados localmente durante o desenvolvimento.
+# PDFs e fotos de exercicios nao entram no repositorio/deploy.
+*
+!.gitignore
+!README.md
